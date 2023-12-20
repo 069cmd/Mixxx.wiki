@@ -1,10 +1,10 @@
-***
-# 
-***
 # Ressourcen
-[Handbuch V2.3](https://manual.mixxx.org/2.3/de/chapters/introduction) [Mixxx Forum](https://mixxx.discourse.group/)
+
+[Handbuch V2.3](https://manual.mixxx.org/2.3/de/chapters/introduction) 
+[Mixxx Forum](https://mixxx.discourse.group/)
+
 ***
-## Kommandozeilenbefehle
+# Kommandozeilenbefehle
 
 Default Startmodus: C:\Programme\Mixxx\mixxx --developer --controllerDebug
 
