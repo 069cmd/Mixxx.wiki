@@ -1,8 +1,8 @@
 ***
-# Mixxx software DJ controller
+# 
 ***
-## Handbuch
-[V2.3](https://manual.mixxx.org/2.3/de/chapters/introduction)
+# Ressourcen
+[Handbuch V2.3](https://manual.mixxx.org/2.3/de/chapters/introduction) [Mixxx Forum](https://mixxx.discourse.group/)
 ***
 ## Kommandozeilenbefehle
 
