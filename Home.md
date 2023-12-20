@@ -1,8 +1,12 @@
 ***
 # Mixxx software DJ controller
 ***
+## Handbuch
+[V2.3](https://manual.mixxx.org/2.3/de/chapters/introduction)
+***
+## Kommandozeilenbefehle
 
-C:\Programme\Mixxx\mixxx --developer --controllerDebug
+Default Startmodus: C:\Programme\Mixxx\mixxx --developer --controllerDebug
 
 _--resourcePath PATH_
 
